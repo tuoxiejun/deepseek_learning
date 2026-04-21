@@ -1,0 +1,52 @@
+# ====================
+# 核心：Python 项目必备
+# ====================
+# 字节码缓存（运行代码后自动产生，无需提交）
+__pycache__/
+*.py[cod]
+*.so
+
+# 虚拟环境（必须忽略！通常体积很大且与环境相关）
+.venv/
+venv/
+env/
+ENV/
+
+# 包管理工具生成的构建目录
+build/
+dist/
+*.egg-info/
+
+# ====================
+# 核心：IDE 和 系统文件
+# ====================
+# VS Code (如果你使用)
+.vscode/
+.history/
+
+# PyCharm
+.idea/
+
+# macOS 系统文件
+.DS_Store
+
+# Jupyter Notebook 临时文件
+.ipynb_checkpoints/
+
+# ====================
+# 针对：调用 DeepSeek 模型
+# ====================
+# **最重要：API 密钥配置文件（防止密钥泄露到 GitHub）**
+# 假设你将密钥保存在这里，在代码中通过 python-dotenv 读取
+.env
+config.secret.json
+secrets/
+
+# ====================
+# 可选：日志和测试报告
+# ====================
+*.log
+.pytest_cache/
+htmlcov/
+.tox/
+**.code-workspace
